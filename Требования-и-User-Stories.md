@@ -26,7 +26,7 @@
 
 ## Диаграмма вариантов использования (Use Case Diagram)
 
-```markdown
+```mermaid
 graph LR
     %% Акторы
     User((Пользователь))
